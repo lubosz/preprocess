@@ -1,11 +1,12 @@
-cmake_minimum_required(VERSION 2.8.12)
+cmake_minimum_required(VERSION 3.10)
 
 # Define a single cmake project
 project(preprocess)
 
 #Set for FindICU.cmake
 set(CMAKE_MODULE_PATH ${PROJECT_SOURCE_DIR})
-set(CMAKE_CXX_STANDARD 11)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 # Compile all executables into bin/
 set(EXECUTABLE_OUTPUT_PATH ${PROJECT_BINARY_DIR}/bin)
@@ -52,4 +53,3 @@ include_directories(
 add_subdirectory(util)
 add_subdirectory(preprocess)
 add_subdirectory(moses)
-
